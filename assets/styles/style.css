@@ -1,0 +1,65 @@
+/* Estilos gerais */
+QMainWindow {
+    background-color: #1e1e1e;
+}
+
+QWidget {
+    color: #ffffff;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Botões */
+QPushButton {
+    background-color: #2b579a;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+QPushButton:hover {
+    background-color: #1e3a6e;
+}
+
+QPushButton:pressed {
+    background-color: #152c57;
+}
+
+/* Campos de texto */
+QLineEdit, QSpinBox, QComboBox, QTimeEdit {
+    background-color: #2a2a2a;
+    border: 1px solid #444;
+    border-radius: 3px;
+    padding: 5px;
+    color: white;
+}
+
+/* Listas */
+QListWidget {
+    background-color: #2a2a2a;
+    border: 1px solid #444;
+    border-radius: 3px;
+}
+
+/* Group boxes */
+QGroupBox {
+    border: 1px solid #444;
+    border-radius: 5px;
+    margin-top: 10px;
+    padding-top: 10px;
+    font-weight: bold;
+}
+
+/* Progress bar */
+QProgressBar {
+    border: 1px solid #444;
+    border-radius: 3px;
+    text-align: center;
+    background-color: #2a2a2a;
+}
+
+QProgressBar::chunk {
+    background-color: #2b579a;
+    border-radius: 2px;
+}

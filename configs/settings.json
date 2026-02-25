@@ -1,0 +1,54 @@
+{
+    "servers": [
+        {
+            "name": "Servidor Principal",
+            "ip_address": "192.168.150.2",
+            "port": 80,
+            "backup_path": "/backup.gz",
+            "protocol": "http",
+            "username": null,
+            "password": null,
+            "active": true,
+            "last_status": "Online",
+            "last_check": "2026-02-12T11:13:39.448969"
+        }
+    ],
+    "schedule": {
+        "enabled": true,
+        "hour": 9,
+        "minute": 21,
+        "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+        ],
+        "run_on_startup": false,
+        "run_in_background": true
+    },
+    "settings": {
+        "compression": "GZ (.gz)",
+        "max_backup_files": 5,
+        "backup_folder": "//srv2/BKP_SMART",
+        "network_speed_limit": 3072,
+        "verify_integrity": true,
+        "delete_old_backups": true,
+        "notification_enabled": true,
+        "start_with_windows": false,
+        "minimize_to_tray": true,
+        "auto_check_status": true,
+        "check_interval": 1565,
+        "email_enabled": false,
+        "email_from": "",
+        "email_to": "",
+        "email_smtp_server": "smtp.gmail.com",
+        "email_smtp_port": 587,
+        "email_password": "",
+        "email_send_log": true,
+        "email_send_on_success": true,
+        "email_send_on_error": true
+    },
+    "selected_server": null
+}
